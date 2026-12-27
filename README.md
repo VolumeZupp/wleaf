@@ -17,7 +17,9 @@ Offline CLI command reference (**15 sections, 726 entries**) written in pure Pyt
 
 ### Installation
 Quick installation via terminal using the command below:
+
 curl -fsSL https://raw.githubusercontent.com/VolumeZupp/wleaf/main/install.sh | bash && exec $SHELL
+
 Download the latest archive from [Releases](../../releases) or unpack locally:
 ~~~bash
 tar -xzf wleaf.tar.gz && bash wleaf/install.sh && exec $SHELL
@@ -67,7 +69,9 @@ MIT License — VolumeZupp. *Note: A significant part of the content and code wa
 
 ### Установка
 Быстрая установка через терминал осуществляется при помощи команды находящейся ниже:
+
 curl -fsSL https://raw.githubusercontent.com/VolumeZupp/wleaf/main/install.sh | bash && exec $SHELL
+
 Скачайте архив из раздела [Releases](../../releases) или распакуйте локально:
 ~~~bash
 tar -xzf wleaf.tar.gz && bash wleaf/install.sh && exec $SHELL
