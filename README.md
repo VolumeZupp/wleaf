@@ -16,6 +16,8 @@ Offline CLI command reference (**15 sections, 726 entries**) written in pure Pyt
 * *Not supported:* minimal containers without Python (e.g., base Alpine) and native Windows CMD/PowerShell (use WSL2 or Git Bash).
 
 ### Installation
+Quick installation via terminal using the command below:
+curl -fsSL https://raw.githubusercontent.com/VolumeZupp/wleaf/main/install.sh | bash && exec $SHELL
 Download the latest archive from [Releases](../../releases) or unpack locally:
 ~~~bash
 tar -xzf wleaf.tar.gz && bash wleaf/install.sh && exec $SHELL
@@ -64,6 +66,8 @@ MIT License — VolumeZupp. *Note: A significant part of the content and code wa
 * *Ограничения:* не работает в минимальных контейнерах без Python (базовый Alpine) и в стандартных CMD/PowerShell Windows (используйте WSL2 или Git Bash).
 
 ### Установка
+Быстрая установка через терминал осуществляется при помощи команды находящейся ниже:
+curl -fsSL https://raw.githubusercontent.com/VolumeZupp/wleaf/main/install.sh | bash && exec $SHELL
 Скачайте архив из раздела [Releases](../../releases) или распакуйте локально:
 ~~~bash
 tar -xzf wleaf.tar.gz && bash wleaf/install.sh && exec $SHELL
