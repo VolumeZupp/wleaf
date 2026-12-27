@@ -5,6 +5,8 @@ Offline CLI command reference (**15 sections, 726 entries**) written in pure Pyt
 [English](#english) | [Русский](#russian)
 
 ---
+<img width="702" height="739" alt="изображение" src="https://github.com/user-attachments/assets/da1a1d0d-1534-4dc5-a3ce-3ed9e512b036" />
+---
 
 ## English
 
