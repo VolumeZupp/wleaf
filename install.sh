@@ -12,7 +12,7 @@ trap cleanup EXIT
 if [ ! -f "$DIR/help.py" ] || [ ! -d "$DIR/help_modules" ]; then
   echo "Downloading wleaf from GitHub..."
   TMP_DIR="$(mktemp -d)"
-  ARCHIVE_URL="https://github.com"
+  ARCHIVE_URL="https://github.com/VolumeZupp/wleaf/archive/refs/heads/main.tar.gz"
 
   if command -v curl >/dev/null 2>&1; then
     curl -fsSL "$ARCHIVE_URL" -o "$TMP_DIR/wleaf.tar.gz"
