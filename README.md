@@ -42,6 +42,9 @@ All hotkeys and the `help` command work automatically on both EN and RU keyboard
 | `Tab` | Menu (session logs & key remapping) |
 | `Esc` / `Ctrl+C` | Exit |
 
+### Customization
+See [CUSTOMIZATION.md](CUSTOMIZATION.md) to add custom modules or repack the archive.
+
 ### Uninstall
 ~~~bash
 rm -rf ~/.cli_help* ~/.help_modules* ~/.local/bin/рудз
@@ -86,6 +89,9 @@ tar -xzf wleaf.tar.gz && bash wleaf/install.sh && exec $SHELL
 | `Space` | Ввести точный путь или ID |
 | `Tab` | Меню (журнал сессий и переназначение клавиш) |
 | `Esc` / `Ctrl+C` | Выход |
+
+### Настройка и сборка
+См. [CUSTOMIZATION.md](CUSTOMIZATION.md), чтобы добавить свои модули команд или пересобрать архив.
 
 ### Удаление
 ~~~bash
